@@ -1,0 +1,20 @@
+#include<iostream>
+//C++ Program to Reverse a Number using While Loop
+ 
+using namespace std;
+int main()
+{
+    int num, temp,r, rev = 0;
+    cout << "Enter a number : ";
+    cin >> num;
+    temp = num;
+    while (temp != 0)
+    {
+        r = temp % 10;
+        rev = rev * 10 + r;
+        temp /= 10;
+    }
+    cout << "\nThe reverse of " << num << " is : " << rev;
+    return 0;
+
+}

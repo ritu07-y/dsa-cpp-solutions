@@ -1,0 +1,15 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+    int rows=4;
+    for(int i=4;i<rows;i++)
+    {
+        for(int j=4;j>=rows;j--)
+        { 
+            cout<<"*";
+        }
+        cout<<"\n";
+    }
+    return 0;
+}
